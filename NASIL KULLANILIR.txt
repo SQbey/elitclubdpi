@@ -1,0 +1,26 @@
+elitclub
+========
+
+1. "sqbey elitclub.exe" dosyasına çift tıkla.
+2. "Evet" de.
+3. "Açık" yazınca siteye gir.
+
+PENCERE
+  Her site / Discord / Roblox   Programın nerede çalışacağını seçer
+  Ping                          İnternetinin gecikmesi
+  Dene ve düzelt                Üstteki kutuya açılmayan siteyi yaz, bas
+  DNS yönlendirme               Açık kalsın. Okul/iş iç adresleri açılmazsa kapat
+  Windows ile başlat            Oturum açınca kendiliğinden başlar
+  -                             Saatin yanında çalışmaya devam eder
+  X                             Tamamen kapatır
+
+"VPN gerekir" yazarsa o site bu programla açılmaz (IP engeli ya da
+güçlü filtre).
+
+KALDIRMAK
+  "Windows ile başlat" açıksa kapat, programı kapat, bilgisayarı yeniden
+  başlat, bu klasörü ve "C:\Program Files\sqbey elitclub" klasörünü sil.
+
+GoodbyeDPI ile aynı anda çalıştırma.
+
+developer sqbey

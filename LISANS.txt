@@ -1,0 +1,7 @@
+﻿sqbey elitclub
+(c) 2026 sqbey. Tüm hakları saklıdır.
+
+Bu program izinsiz kopyalanamaz, değiştirilemez, satılamaz veya başka
+bir isimle paylaşılamaz.
+
+Programın kullandığı WinDivert kendi lisansına tabidir: LICENSE-windivert.txt
